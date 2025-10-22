@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – Dario Dezi Photography</title>
+  <meta name="description" content="Portfolio fotografico di Dario Dezi – fotografia di reportage, matrimoni, moda ed eventi. Racconti visivi unici e autentici con sensibilità artistica." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Raleway:wght@300;500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1: #fffaf7;
+      --bg2: #fff1e7;
+      --tint1: #ffe8d9;
+      --tint2: #ffd5b8;
+      --panel: #ffffff;
+      --muted: #7a6f67;
+      --fg: #2d2925;
+      --brand: #f2a86d;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      font-family: 'Raleway', sans-serif;
+      line-height: 1.7;
+      color: var(--fg);
+    }
+
+    /* sfondo statico diagonale arancio cipria */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      z-index: -1;
+      background: linear-gradient(135deg, var(--bg1), var(--tint1), var(--tint2), var(--bg2));
+      background-size: cover;
+      opacity: 0.9;
+    }
+
+    header {
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #f1e4db;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 6%; }
+    .logo-text {
+      font-family: 'Great Vibes', cursive;
+      font-size: 36px;
+      color: var(--brand);
+      letter-spacing: 1px;
+      line-height: 1;
+    }
+    .subtitle {
+      font-family: 'Raleway', sans-serif;
+      font-size: 13px;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 2px;
+      margin-top: -6px;
+    }
+    .menu a { margin-left: 24px; color: var(--fg); opacity: 0.8; font-weight: 500; }
+    .menu a:hover, .menu a.active { opacity: 1; border-bottom: 2px solid var(--brand); }
+
+    .hero {
+      padding: 70px 6%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero h1 { font-size: clamp(30px, 5vw, 52px); margin: 0 0 20px; font-family: 'Playfair Display', serif; }
+    .hero p { font-size: 18px; color: var(--muted); }
+
+    .btn {
+      background: var(--brand);
+      color: white;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: box-shadow .25s, transform .25s, background .25s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .btn:hover { background: #e6934d; box-shadow: 0 8px 20px rgba(0,0,0,0.18); transform: translateY(-2px); }
+
+    section { padding: 70px 6%; background: transparent; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid #f2e1d8;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    h2 { font-family: 'Playfair Display', serif; font-size: 34px; margin-bottom: 14px; color: var(--fg); }
+    small { color: var(--muted); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .grid img { border: 1px solid #f3e5db; transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 12px; width: 100%; height: auto; object-fit: cover; }
+    .grid img:hover { transform: scale(1.06); box-shadow: 0 8px 20px rgba(0,0,0,0.18); }
+
+    footer {
+      background: #fff5ee;
+      color: var(--muted);
+      text-align: center;
+      padding: 24px 0;
+      border-top: 1px solid #f3e0d6;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div>
+        <div class="logo-text">Dario Dezi</div>
+        <div class="subtitle">Photography</div>
+      </div>
+      <nav class="menu">
+        <a href="#matrimoni">Matrimoni</a>
+        <a href="#moda">Moda</a>
+        <a href="#eventi">Eventi</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div>
+        <h1>Racconti di storie uniche</h1>
+        <p>Realizzo servizi fotografici di reportage per matrimoni, moda ed eventi, catturando in modo autentico e personale le emozioni e le esperienze dei miei clienti. Ogni scatto diventa parte di una storia, raccontata con sensibilità e luce.</p>
+        <button class="btn">Guarda le Gallerie</button>
+      </div>
+      <img src="https://drive.google.com/uc?export=view&id=1-stqpnTh8vsZ1No1zkB1GcOnJe7fZXs3" alt="Sposi che ballano" />
+    </section>
+
+    <section id="matrimoni">
+      <h2>Matrimoni</h2>
+      <div class="grid">
+        <img src="https://drive.google.com/uc?export=view&id=1FQU9XNwQhbOPClkTUqUpaKo0p6nsdx4z" alt="Matrimonio" />
+        <img src="https://drive.google.com/uc?export=view&id=15ZLrZ3Zewfi4AZBexUThQ-uJEPet2lhf" alt="Dettaglio matrimonio" />
+        <img src="https://drive.google.com/uc?export=view&id=1QC_m3mpHlkkjI2OPCs-T7XBmyLZ0KeXV" alt="Cerimonia" />
+      </div>
+    </section>
+
+    <section id="moda">
+      <h2>Moda</h2>
+      <div class="grid">
+        <img src="https://drive.google.com/uc?export=view&id=1-WHFhi0mhLUIyGGS3uOrrf2V6Km8cvgL" alt="Sfilata" />
+        <img src="https://drive.google.com/uc?export=view&id=16gbWKpVpzyVG1HcvtKoq5zP-5bJDUQU6" alt="Dettaglio moda" />
+        <img src="https://drive.google.com/uc?export=view&id=1K1XWsMwmQGbkIO-sNfcxIHHydYbB9zgM" alt="Backstage" />
+      </div>
+    </section>
+
+    <section id="eventi">
+      <h2>Eventi</h2>
+      <div class="grid">
+        <img src="https://drive.google.com/uc?export=view&id=12YGCn2J8UMgA2p5Sbel0RdHMyRJSilvx" alt="Evento live" />
+        <img src="https://drive.google.com/uc?export=view&id=1Ekmujc4QMTlV5JWh6KXHLdIuyQ-Lo1Q3" alt="Corporate" />
+        <img src="https://drive.google.com/uc?export=view&id=1LndUQ46G7LzxcjhTvLR6PwxKA41mM46U" alt="Musica" />
+      </div>
+    </section>
+
+    <section id="contatti">
+      <h2>Contatti</h2>
+      <div class="panel">
+        <p>Email: <a href="mailto:dario.dezi@gmail.com">dario.dezi@gmail.com</a></p>
+        <p>Telefono/WhatsApp: <a href="tel:+393933793936">+39 393 379 3936</a></p>
+        <p>Instagram: <a href="https://instagram.com/dario.dezi" target="_blank">@dario.dezi</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Dario Dezi · Marino (RM)
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
